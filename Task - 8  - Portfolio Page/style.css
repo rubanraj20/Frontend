@@ -1,0 +1,156 @@
+    body{
+        font-family:Arial, Helvetica, sans-serif ;
+            background-image: url(image.jpg);
+            background-size:auto;
+            background-position:bottom;
+            background-repeat: no-repeat;
+        }
+        header {
+            justify-content: space-between;
+            background-color: #7D265A;
+            color: aliceblue;
+            padding: 20px 50px;
+            align-items: center;
+            font-size: 30px;
+        }
+        #navbar ul{
+            list-style: none;
+            text-decoration: none;
+            display: flex;
+            gap: 30px;
+        }
+        #navbar ul li a{
+            text-decoration: none;
+            color: black;
+            font-size: 22px;
+            color: aliceblue;
+        }
+        #navbar ul li a:hover{
+            border-bottom: 5px solid red;
+            color: whitesmoke;
+        }
+        header h1:hover{
+            color: red;
+        }
+        #footer {
+            background-color: #7D265A;
+            text-align: center;
+            padding: 18px 20px;
+            color: white;
+            font-size: 16px;
+        }
+        #footer a{
+            text-decoration: none;
+            color: white;
+            font-size: 20px;
+            padding: 8px;
+        }
+        #footer a:hover{
+            border-bottom: 4px solid red;
+        }
+        #home{
+            color: whitesmoke;
+            text-align: left;
+            min-height: 83.1vh;
+            flex-direction: column;
+            display: flex;
+            justify-content: center;
+            padding: 200px;
+            font-size: 30px;
+            text-shadow: 1px 1px black;
+        }
+        #home a{
+            text-decoration: none;
+            color: black;
+            background-color: whitesmoke;
+            text-align: center;
+            padding: 5px;
+        }
+        #home a:hover{
+            transform: translateY(-5px);
+            transition: 0.3s;
+            padding: 10px 20px;
+            background-color: #7D265A;
+            color: white;
+        }
+        #about h2,#about {
+            color: whitesmoke;
+            font-size: 35px;
+        }
+        #about {
+            padding-bottom: 2%;
+        }
+        #skills {
+            text-align: center;
+            padding: 50px;
+            color: whitesmoke;
+        }
+        #container {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 15px;
+        }
+        .skillbox {
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            padding: 20px;
+            text-align: center;
+        }
+        .skillbox h3 {
+            font-size: 30px;
+            color: white;
+            margin-bottom: 10px;
+        }
+        .skillbox p {
+            font-size: 16px;
+            color: white;
+        }
+        .skillbox:hover {
+            box-shadow: 0px 0px 10px #7D265A;
+            transform: translateY(-5px);
+            transition: 0.3s;
+        }
+        #projects {
+        text-align: center;
+        padding: 50px;
+        color: whitesmoke;
+        }
+
+        #projectcontainer {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 20px;
+        }
+        .projectbox {
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        padding: 25px;
+        text-align: center;
+        }
+        .projectbox h3 {
+        font-size: 25px;
+        color: whitesmoke;
+        margin-bottom: 15px;
+        }
+        .projectbox p {
+        font-size: 16px;
+        color:whitesmoke;
+        line-height: 1.6;
+        }
+        .projectbox a {
+        display: inline-block;
+        text-decoration: none;
+        background-color: whitesmoke;
+        color: black;
+        padding: 10px 20px;
+        border-radius: 5px;
+        }
+        .projectbox a:hover {
+        background-color: #a13b77;
+        color: whitesmoke;
+        }
+        .projectbox:hover {
+        box-shadow: 0px 0px 10px #7D265A;
+        transform: translateY(-5px);
+        transition: 0.3s;
+        }
