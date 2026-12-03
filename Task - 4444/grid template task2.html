@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Grid Layout 2</title>
+
+  <style>
+    body {
+      display: grid;
+      border: 1px solid rgb(0,0,0);
+      grid-template-areas:
+        "nav header header"
+        "nav article article"
+        "nav footer footer";
+      grid-template-rows: 80px 200px 80px;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 2px;
+    }
+    #container {
+      border: 1px solid black;
+      grid-area: header;
+      background: lightblue;
+    }
+    #navbar {
+      border: 1px solid black;
+      grid-area: nav;
+      background: lightgreen;
+    }
+    #maincontent {
+      border: 1px solid black;
+      grid-area: article;
+      background: lightyellow;
+    }
+    #pagefooter {
+      border: 1px solid black;
+      grid-area: footer;
+      background: lightgray;
+    }
+    header,nav,article,footer{
+      padding: 30px;
+      text-align: center;
+      box-sizing: border-box;
+    }
+  </style>
+</head>
+
+<body>
+    <header id="container">Header</header>
+    <nav id="navbar">Nav</nav>
+    <article id="maincontent">main content of the page</article>
+    <footer id="pagefooter">Footer of the page</footer>
+</body>
+</html>
